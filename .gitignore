@@ -1,0 +1,6 @@
+node_modules/
+runs/
+site/
+docs/about.md
+.env*
+!.env.example

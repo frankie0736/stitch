@@ -1,0 +1,29 @@
+{
+  "name": "stitch",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "closed-loop": "tsx src/closed-loop.ts",
+    "normalize-site": "tsx src/normalize-site.ts",
+    "website": "tsx src/generate-website.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "stitch",
+    "google",
+    "sdk",
+    "playwright"
+  ],
+  "license": "ISC",
+  "description": "Google Stitch SDK closed-loop exploration and automation.",
+  "dependencies": {
+    "@google/stitch-sdk": "^0.0.3",
+    "dotenv": "^17.3.1",
+    "playwright": "^1.58.2",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}
